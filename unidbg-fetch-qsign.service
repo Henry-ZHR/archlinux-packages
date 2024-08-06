@@ -1,0 +1,11 @@
+[Unit]
+Description=unidbg-fetch-qsign daemon
+After=network.target
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/unidbg-fetch-qsign --basePath=/var/lib/unidbg-fetch-qsign/
+User=unidbg-fetch-qsign
+
+[Install]
+WantedBy=multi-user.target
