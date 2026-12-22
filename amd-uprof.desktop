@@ -1,11 +1,12 @@
-# From amduprof_5.1-701_amd64.deb
+# Modified from amduprof_6.0-1520_amd64.deb
+# /opt/AMDuProf_6.0-1520/bin/amdprofilericon.desktop
 [Desktop Entry]
 Name=AMD uProf
 Terminal=false
 Type=Application
 Categories=Application;Development;
 StartupWMClass=AMDuProf-bin
-Version=5.1-701
+Version=6.0-1520
 Exec=/opt/amduprof/bin/AMDuProf
 Icon=/opt/amduprof/Resources/AMDLogoBlack.png
 Path=/opt/amduprof/

@@ -1,13 +1,14 @@
 # Modified from AUR amduprof
 
 pkgname=(amduprof amdpowerprofiler-dkms)
-pkgver=5.1.701
+pkgver=6.0.1520
 pkgrel=1
 pkgdesc='AMD uProf performance analysis tool-suite'
 arch=('x86_64')
 url='https://developer.amd.com/amd-uprof/'
 license=('custom')
 depends=(bash)
+makedepends=(rdfind)
 optdepends=('dkms: For AMDPowerProfiler')
 options=('staticlibs' '!strip' 'libtool')
 source=(
@@ -15,7 +16,7 @@ source=(
   'amd-uprof.desktop'
 )
 md5sums=(
-  'a297f370e633505e4c432da4f94c680a'
+  'd917c4397acca44ea328b48ba57d79af'
   'SKIP'
 )
 
@@ -31,6 +32,8 @@ package_amduprof() {
   ln -s "${prefix}"/bin/Help/man1/{AMDProfilerService,AMDuProfCLI-{collect,compare,info,profile,report,timechart,translate}}.1.gz "${pkgdir}/usr/share/man/man1"
 
   rm -f "${pkgdir}${prefix}"/bin/AMDPowerProfiler{Driver.sh,DriverSource.tar.gz,Version}
+
+  rdfind -makehardlinks true "${pkgdir}"
 }
 
 package_amdpowerprofiler-dkms() {
